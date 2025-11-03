@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healing Space Foundation - Enquiries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="enquiry">
+  <header>
+    <h1>Service Enquiry</h1>
+        <nav>
+            <a href="index.html"><h3>Back to Home</h3></a>
+        </nav>
+  </header>
+
+  <main>
+    <p>Interested in joining our programs or volunteering? Complete the form below:</p>
+
+    <form id="enquiryForm" onsubmit="validateEnquiryForm(event)">
+      <label for="fullName">Full Name:</label>
+      <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+      <label for="enquiryEmail">Email:</label>
+      <input type="email" id="enquiryEmail" placeholder="Enter your email" required>
+
+      <label for="enquiryType">Type of Enquiry:</label>
+      <select id="enquiryType" required>
+        <option value="">Select one</option>
+        <option value="Volunteer">Volunteer</option>
+        <option value="Sponsor">Sponsor</option>
+        <option value="Service">Service</option>
+      </select>
+
+      <label for="details">Additional Details:</label>
+      <textarea id="details" rows="5" placeholder="Provide any additional information"></textarea>
+
+      <button type="submit">Submit Enquiry</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Healing Space Foundation. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

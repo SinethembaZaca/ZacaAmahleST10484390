@@ -1,0 +1,473 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE STYLES */
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #fffafa;
+    background-color: #2c3e50;
+    padding: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #d462ff; 
+}
+
+ul {
+    list-style: disc;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+/* HOME PAGE */
+.home main, .hero, .home main p {
+    text-align: center;
+}
+
+/* MAIN CONTENT HOME PAGE */
+.home main h1, 
+.home main h2, 
+.home main h3 {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CONTENT HEADINGS */
+main h1 {
+ color: #002366; 
+    margin-bottom: 15px;
+}
+main h2 {
+    color: #43bfc7; 
+    margin-bottom: 15px;
+}
+main h3 {
+    color: #e45E9D; 
+    margin-bottom: 15px;
+}
+main h4 {
+    color: #c12283; 
+    margin-bottom: 15px;
+}
+main h5 {
+    color: #fff380; 
+    margin-bottom: 15px;
+}
+main h6 {
+    color: #fff8c6; 
+    margin-bottom: 15px;
+}
+/* CENTER ENQUIRY & NEWSLETTER PAGES */
+.enquiry main, 
+.newsletter main {
+    text-align: center;
+}
+
+/* FORM BOXES */
+.enquiry form input,
+.enquiry form textarea,
+.enquiry form select,
+.enquiry form button,
+.newsletter form input,
+.newsletter form textarea,
+.newsletter form select,
+.newsletter form button {
+    max-width: 400px; 
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+/* FORM BUTTONS */
+.enquiry form button,
+.newsletter form button {
+    padding: 10px 20px;
+}
+
+/* HEADER */
+header {
+    background: #c2dfff;
+    color: #43bfc7;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* LOGO */
+header img.logo {
+    height: 170px;
+    width: 170px;
+}
+
+/* NAVIGATION */
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    color: #43bfc7; 
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    background: #e3319d;
+    color: #fffaf0;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* SECTIONS & ARTICLES */
+section, article {
+    margin-bottom: 50px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 30px;
+}
+
+/* IMAGES */
+section img, article img {
+    width: 100%;
+    max-width: 400px; 
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* RESOURCES PAGE IMAGES */
+.resources img {
+    max-width: 150px; 
+}
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.resource-btn {
+  display: inline-block;
+  background-color: #fff380;
+  color: #151b54;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.resource-btn:hover {
+  background-color: #f535aa;
+  transform: translateY(-3px);
+}
+.content {
+  text-align: center;
+  color:#c2dfff;
+  margin: 0 auto;
+  max-width: 800px; 
+}
+/* CONTACT PAGE STYLING */
+.contact main {
+    text-align: center; 
+}
+
+/* FORM CONTACT PAGE */
+.contact form input,
+.contact form textarea,
+.contact form select,
+.contact form button {
+    max-width: 400px; 
+    margin-left: auto;
+    margin-right: auto;
+    display: block; 
+}
+
+/* BUTTON */
+.contact form button {
+    padding: 10px 20px;
+    background: #002366; 
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact form button:hover {
+    background: #ffb6c1;
+    color: #2c3e50;
+}
+
+.contact form textarea {
+    height: 120px;
+}
+
+.contact form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #002366;
+}
+
+.contact form input,
+.contact form textarea {
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPHS */
+p {
+    margin-bottom: 20px;
+}
+
+/* FORMS */
+form input, form textarea, form select, form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+form button {
+    background: #002366; 
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: #ffb6c1;
+    color: #2c3e50;
+}
+
+/* FOOTER */
+footer {
+    background: midnightblue;
+    color: crimson;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: 30px;
+}
+
+/* Enquiry Page */
+body.enquiry {
+  background: linear-gradient(135deg, #151b54, #2c3e50);
+  color: #fffaf0;
+}
+
+.enquiry header {
+  background: #43bfc7;
+  color: #fff;
+  text-align: center;
+  padding: 40px 0;
+  border-bottom: 4px solid #e3319d;
+}
+
+.enquiry header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.enquiry main {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.enquiry form label {
+  color: #fff380;
+  font-weight: bold;
+}
+
+.enquiry form input,
+.enquiry form select,
+.enquiry form textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #43bfc7;
+  color: #fff;
+}
+
+.enquiry form input:focus,
+.enquiry form select:focus,
+.enquiry form textarea:focus {
+  outline: none;
+  border-color: #f535aa;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.enquiry form button {
+  background: #f535aa;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 12px 25px;
+  transition: 0.3s ease;
+}
+
+.enquiry form button:hover {
+  background: #fff380;
+  color: #151b54;
+  transform: translateY(-3px);
+}
+
+/* Contact */
+body.contact {
+  background: linear-gradient(135deg, #002366, #151b54);
+  color: #fffaf0;
+}
+
+.contact header {
+  background: #c2dfff;
+  color: #151b54;
+  padding: 25px 20px;
+  text-align: center;
+  border-bottom: 4px solid #43bfc7;
+}
+
+.contact main {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.contact h2 {
+  color: #fff380;
+  margin-bottom: 20px;
+}
+
+.contact form label {
+  color: #43bfc7;
+  font-weight: bold;
+}
+
+.contact form input,
+.contact form select,
+.contact form textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #43bfc7;
+  color: #fff;
+}
+
+.contact form input:focus,
+.contact form select:focus,
+.contact form textarea:focus {
+  outline: none;
+  border-color: #e3319d;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.contact form button {
+  background: #e3319d;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 12px 25px;
+  transition: 0.3s ease;
+}
+
+.contact form button:hover {
+  background: #fff380;
+  color: #151b54;
+  transform: translateY(-3px);
+}
+
+.contact p {
+  color: #c2dfff;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    header h2 {
+        font-size: 1rem;
+    }
+
+    header img.logo {
+        height: 80px; 
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+
+    section img, article img {
+        max-width: 100%;
+    }
+
+    footer {
+        font-size: 0.8rem;
+    }
+
+    /* Resources images on mobile */
+    .resources img {
+        max-width: 150px;
+    }
+}
